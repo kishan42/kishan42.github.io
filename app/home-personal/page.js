@@ -1,4 +1,4 @@
-import generateStylesheetObject from '@/common/generateStylesheetsObject';
+import siteIcons from '@/common/siteIcons';
 import Lines from '@/components/common/Lines';
 import ProgressScroll from '@/components/common/ProgressScroll';
 import Cursor from '@/components/common/cusor';
@@ -24,16 +24,7 @@ export const metadata = {
   title: 'Kishan Kachhadiya | AI/ML Engineer',
   description:
     'AI/ML engineer and NLP researcher working on speech, translation and search. Papers, projects and experience.',
-  icons: {
-    icon: '/assets/imgs/logo-k.svg',
-    shortcut: '/assets/imgs/favicon.ico',
-    other: generateStylesheetObject([
-      '/assets/css/plugins.css',
-      '/assets/css/style.css',
-      'https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap',
-      'https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@200;300;400;500;600;700&display=swap',
-    ]),
-  },
+  icons: siteIcons,
 };
 
 export default function Home() {

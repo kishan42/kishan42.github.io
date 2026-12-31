@@ -16,6 +16,12 @@ function LoadingScreen() {
           y: -100,
           opacity: 0,
         });
+        // Links such as /#portfolio from another page land in the wrong place
+        // while the layout is still settling, so go to the section again here.
+        tl.add(() => {
+          const target = window.location.hash && document.getElementById(window.location.hash.slice(1));
+          if (target) target.scrollIntoView();
+        });
         tl.to(svg, {
           duration: 0.5,
           attr: { d: curve },

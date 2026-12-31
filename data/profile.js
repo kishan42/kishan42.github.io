@@ -103,6 +103,7 @@ export const projects = [
   {
     tags: ['Speech', 'On-device AI'],
     title: 'Offline Speech-to-Speech Translation App',
+    caseStudy: 'speech-translation-app',
     text: 'Speak in one Indian language and hear the translation in another, entirely on an Android phone with no internet. Tested on a phone in all 462 language directions with no crashes.',
     languages: true,
     stats: [
@@ -115,8 +116,21 @@ export const projects = [
     privateNote: 'GreenAI Services project, source not public',
   },
   {
+    tags: ['Translation', 'LoRA'],
+    title: 'Gujarati–Marathi Translation',
+    caseStudy: 'gujarati-marathi-translation',
+    text: 'Compared a small model trained from scratch with adapted models of up to 3.3 billion parameters. The small one ranked first in its category at ICON 2026, in both directions.',
+    steps: ['28,000 sentence pairs', '18M model trained from scratch', 'Three large models adapted with LoRA', 'Scored on a hidden test set'],
+    stats: [
+      { value: '53.1', label: 'chrF++, to Marathi' },
+      { value: '52.9', label: 'chrF++, to Gujarati' },
+    ],
+    links: [{ label: 'Paper', href: papers[0].links[0].href }],
+  },
+  {
     tags: ['Retrieval', 'LLMs'],
     title: 'Cross-Lingual Math Retrieval',
+    caseStudy: 'cross-lingual-math-retrieval',
     text: 'Finds Hindi math content for English queries. First place at FIRE 2025, ahead on all three official metrics.',
     steps: ['English math query', 'BM25 finds candidates', 'LLM scores each one', 'Ranked Hindi results'],
     stats: [

@@ -88,6 +88,11 @@ function Portfolio() {
                     <div>
                       <p>{project.text}</p>
                       <div className="kk-links">
+                        {project.caseStudy && (
+                          <a href={`/projects/${project.caseStudy}/`} className="kk-link">
+                            Read the case study
+                          </a>
+                        )}
                         {project.links.map((link) => (
                           <ExtLink href={link.href} key={link.label}>
                             {link.label}

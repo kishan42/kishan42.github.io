@@ -13,7 +13,8 @@ const links = [
   { href: '#contact', label: 'Contact' },
 ];
 
-function Navbar() {
+// `home` is the path to the home page when the menu is shown on another page.
+function Navbar({ home = '' }) {
   function handleScroll() {
     const bodyScroll = window.scrollY;
     const navbar = document.querySelector('.navbar');
@@ -39,7 +40,7 @@ function Navbar() {
   return (
     <nav className="navbar navbar-expand-lg bord blur">
       <div className="container o-hidden">
-        <a className="logo kk-logo" href="#home" aria-label="Kishan Kachhadiya, home">
+        <a className="logo kk-logo" href={`${home}#home`} aria-label="Kishan Kachhadiya, home">
           <Logo />
         </a>
 
@@ -65,7 +66,7 @@ function Navbar() {
           <ul className="navbar-nav">
             {links.map((link) => (
               <li className="nav-item" key={link.href}>
-                <a className="nav-link" href={link.href}>
+                <a className="nav-link" href={`${home}${link.href}`}>
                   <span className="rolling-text">{link.label}</span>
                 </a>
               </li>

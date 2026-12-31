@@ -366,6 +366,175 @@
   color: #fff;
 }
 
+.kk-study {
+  padding: 150px 0 80px;
+}
+
+.kk-study h1 {
+  max-width: 900px;
+  margin-top: 24px;
+  font-size: 52px;
+  line-height: 1.15;
+}
+
+.kk-study-summary {
+  max-width: 720px;
+  margin-top: 24px;
+  font-size: 19px;
+}
+
+.kk-study-stats {
+  gap: 28px 64px;
+  margin-top: 48px;
+}
+
+.kk-study-stats > div {
+  max-width: 240px;
+  justify-content: flex-end;
+}
+
+.kk-study-stats dd {
+  color: #fd5b38;
+}
+
+.kk-study-body {
+  display: grid;
+  grid-template-columns: 260px minmax(0, 720px);
+  gap: 48px 80px;
+  margin-top: 64px;
+  padding-top: 48px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.kk-facts {
+  margin: 0;
+}
+
+.kk-facts > div {
+  margin-bottom: 20px;
+}
+
+.kk-facts dt {
+  font-size: 14px;
+  font-weight: 400;
+  color: #a9abac;
+}
+
+.kk-facts dd {
+  margin: 4px 0 0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.kk-study section + section {
+  margin-top: 48px;
+}
+
+.kk-study h2 {
+  margin-bottom: 14px;
+  font-size: 28px;
+}
+
+.kk-study section .kk-steps,
+.kk-study section .kk-bullets {
+  margin: 20px 0;
+}
+
+.kk-study section .kk-steps li {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.kk-bullets {
+  padding-left: 20px;
+  color: #c6c8c9;
+  line-height: 1.8;
+}
+
+.kk-bullets li {
+  margin-bottom: 10px;
+  list-style: disc;
+}
+
+.kk-bullets li::marker {
+  color: #fd5b38;
+}
+
+.kk-table {
+  margin-top: 28px;
+  overflow-x: auto;
+}
+
+.kk-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+
+.kk-table caption {
+  caption-side: top;
+  padding: 0 0 12px;
+  font-size: 14px;
+  color: #a9abac;
+}
+
+.kk-table th,
+.kk-table td {
+  padding: 13px 16px 13px 0;
+  text-align: right;
+  font-weight: 400;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.kk-table th:first-child {
+  text-align: left;
+}
+
+.kk-table thead th {
+  font-size: 14px;
+  color: #a9abac;
+  vertical-align: bottom;
+}
+
+.kk-table .kk-best th,
+.kk-table .kk-best td {
+  font-weight: 600;
+  color: #fd5b38;
+}
+
+.kk-next {
+  display: block;
+  margin-top: 80px;
+  padding: 32px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.kk-next span,
+.kk-next strong {
+  display: block;
+}
+
+.kk-next span {
+  font-size: 14px;
+  color: #a9abac;
+}
+
+.kk-next strong {
+  margin-top: 6px;
+  font-size: 24px;
+}
+
+.kk-next:hover strong {
+  color: #fd5b38;
+}
+
+.kk-next:focus-visible,
+.kk-table:focus-visible {
+  outline: 2px solid #fd5b38;
+  outline-offset: 4px;
+}
+
 @media (min-width: 992px) and (max-width: 1199px) {
   .navbar .navbar-nav .nav-link {
     margin-left: 6px;
@@ -387,6 +556,15 @@
     margin-top: 60px;
   }
 
+  .kk-study {
+    padding-top: 120px;
+  }
+
+  .kk-study h1 {
+    font-size: 38px;
+  }
+
+  .kk-study-body,
   .kk-paper,
   .kk-skills > div,
   .kk-more {
