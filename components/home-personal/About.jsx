@@ -9,8 +9,8 @@ function About() {
             <div className="profile-img">
               <div className="img">
                 <img
-                  src="/assets/imgs/header/p2.jpg"
-                  alt="Portrait"
+                  src="/assets/imgs/header/kishan.jpg"
+                  alt="Kishan Kachhadiya"
                   className="w-100 h-100"
                   style={{ objectFit: 'cover' }}
                 />
@@ -34,16 +34,16 @@ function About() {
               <h6 className="sub-title main-color mb-30">About Me</h6>
               <div className="text">
                 <h4 className="mb-30">
-                  I&apos;m{' '}
+                  I&apos;m an{' '}
                   <span className="fw-200">
-                    AI/ML Engineer and NLP Specialist
+                    AI/ML engineer and NLP researcher
                   </span>{' '}
-                  from Gujarat, India, working in Python-based AI and ML development.
+                  from Gujarat, India.
                 </h4>
                 <p>
-                  I enjoy turning messy real-world data and complex problems into robust, intelligent AI systems.
-                  My aim is to build machine learning solutions that are accurate, scalable, and easy to use, from multilingual NLP and legal Q&A bots to end-to-end MLOps pipelines.
-                  I’ve worked on projects like deepfake audio detection, story-to-image generation, and RAG-based applications that deliver real impact.
+                  I work on speech, translation and search. At GreenAI Services I build
+                  offline speech translation and legal AI, and at the IRLP Lab, DAIICT, I research machine
+                  translation and cross-lingual retrieval. I also served on the Organizing Committee of FIRE 2026.
                 </p>
 
                 <div className="numbers mt-50">
@@ -51,9 +51,9 @@ function About() {
                     <div className="col-md-6">
                       <div className="item bord-thin-top pt-30 d-flex align-items-end mt-20">
                         <div>
-                          <h3 className="fw-300 mb-10">100%</h3>
+                          <h3 className="fw-300 mb-10">4</h3>
                           <h6 className="p-color sub-title">
-                            Clients Satisfaction
+                            Papers, as first author
                           </h6>
                         </div>
                         <div className="ml-auto">
@@ -66,9 +66,9 @@ function About() {
                     <div className="col-md-6">
                       <div className="item bord-thin-top pt-30 d-flex align-items-end mt-20">
                         <div>
-                          <h3 className="fw-300 mb-10">15</h3>
+                          <h3 className="fw-300 mb-10">3</h3>
                           <h6 className="p-color sub-title">
-                            Projects Completed
+                            1st places in AI competitions
                           </h6>
                         </div>
                         <div className="ml-auto">

@@ -1,4 +1,7 @@
 ﻿import React from 'react';
+import ExtLink from '@/components/common/ExtLink';
+import Logo from '@/components/common/Logo';
+import { links } from '@/data/profile';
 
 function Footer() {
   return (
@@ -6,8 +9,8 @@ function Footer() {
       <div className="container pb-40 pt-40 ontop">
         <div className="row justify-content-between">
           <div className="col-lg-2">
-            <div className="logo icon-img-100 md-mb80">
-              <img src="/assets/imgs/logo-light.png" alt="" />
+            <div className="logo kk-logo md-mb80">
+              <Logo />
             </div>
           </div>
           <div className="col-lg-4">
@@ -31,16 +34,16 @@ function Footer() {
               <h6 className="sub-title mb-30">Useful Links</h6>
               <ul className="rest fz-14 opacity-7">
                 <li className="mb-15">
-                  <a href="#about">About</a>
+                  <ExtLink href={links.github} className="">GitHub</ExtLink>
                 </li>
                 <li className="mb-15">
-                  <a href="#services">Services</a>
+                  <ExtLink href={links.linkedin} className="">LinkedIn</ExtLink>
                 </li>
                 <li className="mb-15">
-                  <a href="#blog">Blog</a>
+                  <ExtLink href={links.medium} className="">Medium</ExtLink>
                 </li>
                 <li>
-                  <a href="#contact">Contact</a>
+                  <ExtLink href={links.cv} className="">Resume</ExtLink>
                 </li>
               </ul>
             </div>
@@ -81,7 +84,7 @@ function Footer() {
         <div className="pt-30 pb-30 mt-80 bord-thin-top">
         <div className="text-center">
           <p className="fz-14">
-            (c) 2025 Kishan Kachhadiya. No bugs, just happy accidents.
+            (c) 2027 Kishan Kachhadiya. No bugs, just happy accidents.
           </p>
         </div>
       </div>

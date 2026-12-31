@@ -2,14 +2,14 @@ import React from 'react';
 
 function Marq() {
   const items = [
-  'Python Development',
-  'Machine Learning',
-  'Deep Learning',
-  'Data Science',
-  'NLP & Text Mining',
-  'Computer Vision',
-  'MLOps & Deployment',
-  'AI Product Development',
+  'Speech Translation',
+  'Machine Translation',
+  'Cross-Lingual Search',
+  'RAG',
+  'On-Device AI',
+  'LLM Fine-Tuning',
+  'Text-to-Speech',
+  'MLOps',
   ];
   return (
     <section className="marq">

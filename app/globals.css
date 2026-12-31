@@ -1,0 +1,427 @@
+/* Additions to the template styles in public/assets/css. */
+.kk-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+}
+
+.kk-logo img {
+  flex: none;
+  width: 30px;
+  height: 30px;
+}
+
+.kk-hero {
+  background-color: #0b0b0b;
+}
+
+.kk-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+  background-size: 64px 64px;
+  -webkit-mask-image: linear-gradient(100deg, transparent 30%, #000 100%);
+  mask-image: linear-gradient(100deg, transparent 30%, #000 100%);
+  pointer-events: none;
+}
+
+.header-personal.kk-hero::after {
+  opacity: 0.38;
+  pointer-events: none;
+}
+
+.kk-hero .container {
+  position: relative;
+  z-index: 3;
+}
+
+.kk-hero-text {
+  max-width: 520px;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+.kk-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 16px;
+}
+
+.kk-icon-link {
+  padding: 10px 6px;
+  font-weight: 500;
+}
+
+.kk-icon-link i {
+  margin-right: 6px;
+}
+
+.kk-icon-link:hover {
+  color: #fd5b38;
+}
+
+.kk-link {
+  display: inline-block;
+  padding: 4px 0;
+  color: #fd5b38;
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+  text-decoration-thickness: 1px;
+}
+
+.kk-link:hover {
+  color: #fff;
+}
+
+.kk-hero a:focus-visible,
+.kk-link:focus-visible,
+.kk-more-item:focus-visible {
+  outline: 2px solid #fd5b38;
+  outline-offset: 4px;
+}
+
+.kk-results-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.kk-results-note {
+  margin-bottom: 6px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #c6c8c9;
+}
+
+.kk-results li {
+  display: flex;
+  gap: 22px;
+  align-items: baseline;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.kk-results .kk-link {
+  margin-top: 18px;
+}
+
+.kk-place {
+  flex: 0 0 52px;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1;
+  color: #fd5b38;
+}
+
+.kk-results strong,
+.kk-results small {
+  display: block;
+}
+
+.kk-results strong {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.kk-results small {
+  margin-top: 4px;
+  font-size: 14px;
+  color: #c6c8c9;
+}
+
+.kk-paper {
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 16px 40px;
+  padding: 36px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.kk-paper-venue strong,
+.kk-paper-venue span {
+  display: block;
+}
+
+.kk-paper-venue strong {
+  font-size: 20px;
+}
+
+.kk-paper-venue span {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #c6c8c9;
+}
+
+.kk-paper h4 {
+  font-size: 22px;
+  line-height: 1.4;
+  max-width: 800px;
+}
+
+.kk-paper p {
+  max-width: 720px;
+  margin-top: 12px;
+}
+
+.kk-paper .kk-authors {
+  margin-top: 8px;
+  color: #fff;
+}
+
+.kk-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+  margin-top: 14px;
+}
+
+.kk-panel {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  height: 100%;
+  min-height: 400px;
+  padding: 40px;
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.kk-langs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  font-size: 21px;
+  line-height: 1.5;
+  color: #e4e4e4;
+}
+
+.kk-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.kk-steps li {
+  position: relative;
+  padding: 0 0 22px 32px;
+  font-size: 18px;
+  list-style: none;
+}
+
+.kk-steps li:last-child {
+  padding-bottom: 0;
+}
+
+.kk-steps li::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 0;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #fd5b38;
+}
+
+.kk-steps li:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 25px;
+  bottom: -2px;
+  left: 5px;
+  width: 1px;
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.kk-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 40px;
+  margin: 0;
+}
+
+.kk-stats > div {
+  display: flex;
+  flex-direction: column-reverse;
+}
+
+.kk-stats dt {
+  font-size: 14px;
+  font-weight: 400;
+  color: #c6c8c9;
+}
+
+.kk-stats dd {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.kk-note {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #a9abac;
+}
+
+.kk-more {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 40px;
+  margin-top: 60px;
+}
+
+.kk-more-item {
+  padding: 22px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.kk-more-item strong,
+.kk-more-item span {
+  display: block;
+}
+
+.kk-more-item strong {
+  font-size: 18px;
+}
+
+.kk-more-item span {
+  margin-top: 6px;
+  color: #c6c8c9;
+}
+
+.kk-more-item:hover strong {
+  color: #fd5b38;
+}
+
+.kk-skills {
+  margin: 60px 0 0;
+}
+
+.kk-skills > div {
+  display: grid;
+  grid-template-columns: 200px minmax(0, 1fr);
+  gap: 6px 40px;
+  padding: 20px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.kk-skills dt {
+  font-weight: 600;
+}
+
+.kk-skills dd {
+  margin: 0;
+  color: #c6c8c9;
+}
+
+.kk-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.kk-tags span {
+  padding: 4px 14px;
+  font-size: 13px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 30px;
+}
+
+.kk-job {
+  height: 100%;
+  padding: 32px;
+  background: #0f0f0f;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 12px;
+}
+
+.kk-job-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 20px;
+}
+
+.kk-job-dates {
+  font-size: 13px;
+  color: #c6c8c9;
+}
+
+.kk-edu h4 {
+  margin: 30px 0 16px;
+  font-size: 24px;
+}
+
+.kk-edu strong {
+  display: block;
+  color: #fff;
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .navbar .navbar-nav .nav-link {
+    margin-left: 6px;
+    margin-right: 6px;
+    font-size: 12px;
+  }
+
+  .navbar .contact-button {
+    display: none;
+  }
+}
+
+@media (max-width: 991px) {
+  .navbar .logo.kk-logo {
+    max-width: none !important;
+  }
+
+  .kk-results {
+    margin-top: 60px;
+  }
+
+  .kk-paper,
+  .kk-skills > div,
+  .kk-more {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .kk-panel {
+    min-height: 0;
+    padding: 30px 40px 40px;
+    border-left: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+}
+
+@media (max-width: 575px) {
+  .work-card .card-item .cont {
+    gap: 16px;
+    padding: 28px 24px;
+  }
+
+  .kk-job {
+    padding: 24px 20px;
+  }
+
+  .kk-panel {
+    gap: 22px;
+    padding: 24px 24px 30px;
+  }
+
+  .kk-langs {
+    font-size: 17px;
+    gap: 6px 16px;
+  }
+
+  .kk-stats dd {
+    font-size: 26px;
+  }
+}

@@ -15,14 +15,17 @@ import Blog from '@/components/home-digital-agency/Blog';
 import Testimonials from '@/components/home-modern-studio/Testimonials';
 import Marq from '@/components/home-personal/Marq';
 import About from '@/components/home-personal/About';
+import Research from '@/components/home-personal/Research';
 import Services from '@/components/home-personal/Services';
 import Skills from '@/components/home-personal/Skills';
 import Portfolio from '@/components/home-personal/Portfolio';
 
 export const metadata = {
-  title: 'webfolio',
+  title: 'Kishan Kachhadiya | AI/ML Engineer',
+  description:
+    'AI/ML engineer and NLP researcher working on speech, translation and search. Papers, projects and experience.',
   icons: {
-    icon: '/assets/imgs/favicon.ico',
+    icon: '/assets/imgs/logo-k.svg',
     shortcut: '/assets/imgs/favicon.ico',
     other: generateStylesheetObject([
       '/assets/css/plugins.css',
@@ -47,11 +50,12 @@ export default function Home() {
             <Header />
             <Marq />
             <About />
+            <Research />
             <Services />
             <Portfolio />
             <Skills />
-            <Testimonials />
             <Clients />
+            <Testimonials />
             <Blog />
             <Marq2 />
           </main>
@@ -70,7 +74,7 @@ export default function Home() {
       <Script src="/assets/js/splitting.min.js" strategy="afterInteractive"></Script>
       <Script src="/assets/js/isotope.pkgd.min.js" strategy="afterInteractive"></Script>
       <Script
-        src="/assets/js/imgReveal/imagesloaded.pkgd.min.js"
+        src="/assets/js/imagesloaded.pkgd.min.js"
         strategy="afterInteractive"
       ></Script>
 

@@ -1,5 +1,11 @@
 import React from 'react';
 
+const skills = [
+  ['Core', 'Python, SQL, MongoDB, machine learning, deep learning, MLOps, ETL, web scraping'],
+  ['NLP and LLMs', 'RAG, LoRA and QLoRA, bi-encoders, ColBERT, BM25, vector databases, NER, prompt engineering'],
+  ['Frameworks', 'PyTorch, Hugging Face Transformers, LangChain, FastAPI, Flask, Docker, Redis, MLflow, DVC, Git'],
+];
+
 function Skills() {
   return (
     <section id="skills" className="my-skills section-padding">
@@ -7,10 +13,7 @@ function Skills() {
         <div className="row justify-content-center">
           <div className="col-lg-6 col-md-10">
             <div className="sec-head text-center mb-80">
-              <h3>
-                We&apos;re proud to work with <br />a
-                <span className="opacity-7">diverse range of companies.</span>
-              </h3>
+              <h3>Skills and tools</h3>
             </div>
           </div>
         </div>
@@ -72,10 +75,18 @@ function Skills() {
                   <img src="/assets/imgs/resume/s6.png" alt="" />
                 </div>
               </div>
-              <h6 className="fz-18">Generative Ai</h6>
+              <h6 className="fz-18">Generative AI</h6>
             </div>
           </div>
         </div>
+        <dl className="kk-skills">
+          {skills.map(([group, items]) => (
+            <div key={group}>
+              <dt>{group}</dt>
+              <dd>{items}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </section>
   );

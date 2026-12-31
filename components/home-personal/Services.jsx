@@ -7,18 +7,11 @@ function Services() {
         <div className="sec-head mb-80">
           <div className="d-flex align-items-center">
             <div>
-              <span className="sub-title main-color mb-5">Our Specialize</span>
               <h3 className="fw-600 fz-50 text-u d-rotate wow">
                 <span className="rotate-text">
-                  Featured <span className="fw-200">Services.</span>
+                  What <span className="fw-200">I do.</span>
                 </span>
               </h3>
-            </div>
-            <div className="ml-auto vi-more">
-              <a href="#services" className="butn butn-sm butn-bord radius-30">
-                <span>View All</span>
-              </a>
-              <span className="icon ti-arrow-top-right"></span>
             </div>
           </div>
         </div>
@@ -28,15 +21,15 @@ function Services() {
               <div className="icon-img-60 opacity-5 mb-40">
                 <img src="/assets/imgs/serv-icons/3.png" alt="" />
               </div>
-              <h5>Applied Machine Learning</h5>
+              <h5>Speech and On-Device AI</h5>
               <div className="text mt-40">
                 <div className="mb-10">
-                  <span className="tag">Machine Learning</span>
-                  <span className="tag">Python</span>
+                  <span className="tag">Speech</span>
+                  <span className="tag">Edge AI</span>
                 </div>
                 <p>
-                  I build end-to-end ML pipelines, from data preprocessing to model
-                  training and evaluation, tailored to real-world problems.
+                  I train and shrink speech recognition, translation and text-to-speech
+                  models so they run offline on phones and other small devices.
                 </p>
               </div>
               <a href="#contact" className="mt-40">
@@ -49,15 +42,15 @@ function Services() {
               <div className="icon-img-60 opacity-5 mb-40">
                 <img src="/assets/imgs/serv-icons/4.png" alt="" />
               </div>
-              <h5>NLP & Conversational AI</h5>
+              <h5>Multilingual NLP and RAG</h5>
               <div className="text mt-40">
                 <div className="mb-10">
                   <span className="tag">NLP</span>
                   <span className="tag">LLMs</span>
                 </div>
                 <p>
-                  I design and develop multilingual chatbots, RAG systems, and text
-                  intelligence solutions for search, Q&amp;A, and automation.
+                  I build translation, cross-lingual search and question answering over
+                  complex documents, with a focus on Indian languages.
                 </p>
               </div>
               <a href="#contact" className="mt-40">
@@ -70,15 +63,15 @@ function Services() {
               <div className="icon-img-60 opacity-5 mb-40">
                 <img src="/assets/imgs/serv-icons/5.png" alt="" />
               </div>
-              <h5>MLOps & Deployment</h5>
+              <h5>LLM Platforms and MLOps</h5>
               <div className="text mt-40">
                 <div className="mb-10">
-                  <span className="tag">MLOps</span>
-                  <span className="tag">Deployment</span>
+                  <span className="tag">FastAPI</span>
+                  <span className="tag">Docker</span>
                 </div>
                 <p>
-                  I take models from notebooks to production with scalable APIs,
-                  monitoring, and CI/CD for robust, reliable AI services.
+                  I take models to production behind APIs, with usage quotas, role-based
+                  access and support for many users at once.
                 </p>
               </div>
               <a href="#contact" className="mt-40">

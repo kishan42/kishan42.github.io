@@ -1,5 +1,5 @@
 'use client';
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import { Navigation } from 'swiper';
 
@@ -37,10 +37,15 @@ const posts = [
 ];
 
 function Blog() {
+  // Loop mode clones slides based on the viewport width, which the server can't
+  // know. Enable it only after mount so the server and client HTML match.
+  const [mounted, setMounted] = useState(false);
+  useEffect(() => setMounted(true), []);
+
   const swiperOptions = {
     modules: [Navigation],
     speed: 700,
-    loop: true,
+    loop: mounted,
     spaceBetween: 30,
     slidesPerView: 1.1,
     navigation: {
@@ -79,6 +84,7 @@ function Blog() {
         </div>
         <div className="swiper blog-swiper" data-carousel="swiper">
           <Swiper
+            key={mounted ? 'loop' : 'static'}
             {...swiperOptions}
             id="blog-swiper-container"
             className="swiper-container"

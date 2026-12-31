@@ -1,13 +1,14 @@
 'use client';
 import React, { useEffect } from 'react';
+import Logo from '@/components/common/Logo';
 
 const links = [
   { href: '#home', label: 'Home' },
   { href: '#about', label: 'About' },
-  { href: '#services', label: 'Services' },
-  { href: '#portfolio', label: 'Portfolio' },
+  { href: '#research', label: 'Research' },
+  { href: '#portfolio', label: 'Projects' },
   { href: '#skills', label: 'Skills' },
-  { href: '#testimonials', label: 'Testimonials' },
+  { href: '#experience', label: 'Experience' },
   { href: '#blog', label: 'Blog' },
   { href: '#contact', label: 'Contact' },
 ];
@@ -38,8 +39,8 @@ function Navbar() {
   return (
     <nav className="navbar navbar-expand-lg bord blur">
       <div className="container o-hidden">
-        <a className="logo icon-img-100" href="#home">
-          <img src="/assets/imgs/logo-light.png" alt="logo" />
+        <a className="logo kk-logo" href="#home" aria-label="Kishan Kachhadiya, home">
+          <Logo />
         </a>
 
         <button
