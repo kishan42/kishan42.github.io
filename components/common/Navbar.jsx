@@ -10,7 +10,8 @@ const links = [
   { href: '#skills', label: 'Skills' },
   { href: '#experience', label: 'Experience' },
   { href: '#blog', label: 'Blog' },
-  { href: '#contact', label: 'Contact' },
+  // Only in the phone menu: wider screens show the "Let's contact" button.
+  { href: '#contact', label: 'Contact', phoneOnly: true },
 ];
 
 // `home` is the path to the home page when the menu is shown on another page.
@@ -65,7 +66,7 @@ function Navbar({ home = '' }) {
         >
           <ul className="navbar-nav">
             {links.map((link) => (
-              <li className="nav-item" key={link.href}>
+              <li className={`nav-item${link.phoneOnly ? ' d-lg-none' : ''}`} key={link.href}>
                 <a className="nav-link" href={`${home}${link.href}`}>
                   <span className="rolling-text">{link.label}</span>
                 </a>

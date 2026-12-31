@@ -536,14 +536,10 @@
 }
 
 @media (min-width: 992px) and (max-width: 1199px) {
-  .navbar .navbar-nav .nav-link {
+  nav.navbar .navbar-nav .nav-link {
     margin-left: 6px;
     margin-right: 6px;
     font-size: 12px;
-  }
-
-  .navbar .contact-button {
-    display: none;
   }
 }
 
