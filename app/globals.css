@@ -544,6 +544,11 @@
 }
 
 @media (max-width: 991px) {
+  /* Tall enough to show every link without scrolling inside the menu. */
+  nav.navbar .navbar-collapse {
+    max-height: calc(100vh - 62px);
+  }
+
   .navbar .logo.kk-logo {
     max-width: none !important;
   }
